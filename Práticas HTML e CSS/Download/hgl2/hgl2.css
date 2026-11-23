@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+nav {
+    background-color: #2b5e4a;
+}
+/* Logomarca à esquerda */
+.logo {
+    float: left;
+    padding: 5px 20px;
+}
+
+.logo img {
+    width: 120px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* Lista do menu */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    float: right;
+}
+
+/* Itens do menu */
+nav li {
+    float: left;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 25px;
+}
+
+nav a:hover {
+    background-color: #33745b;
+}
+
+/* Limpeza dos floats */
+nav::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Conteúdo */
+.conteudo {
+    padding: 20px;
+    color: white;
+    /* background-color: darkgreen; */
+}
+
+/* Banner */
+.banner {
+    width: 100vw;
+    height: 90vh;
+    background-attachment: fixed;
+    /* background-color: crimson;
+    background-image: url("Imagens/logomodelo.jpg");
+    background-repeat: repeat-x;
+    background-repeat: repeat-y; */
+    background-image: url("Imagens/casa.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    /* Fonte */
+    color: rgb(208, 201, 201);
+    font-size: 3rem;
+    /* Centralização */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
